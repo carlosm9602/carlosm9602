@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Carlos Mario Hidalgo Becerra
 
 Ingeniero electrónico y mecánico (Colombia). Trabajo entre la planta y los datos: automatización industrial, instrumentación y control por un lado; Python, SQL y Power BI por el otro. Soy instructor en el SENA, doy bootcamps de analítica de datos y dirijo Quantix Engineering.
@@ -41,3 +42,27 @@ Aquí publico proyectos completos, documentados y que se pueden ejecutar. Subo u
 ---
 
 Si buscas a alguien que entienda tanto el sensor como el tablero que muestra su dato, escríbeme por LinkedIn.
+=======
+# Hola, soy Carlos Hidalgo
+
+Ingeniero electrónico y mecánico (COPNIA) en Medellín. Trabajo entre la planta y los datos:
+automatización industrial (PLC, SCADA, instrumentación), ingeniería de datos (Python, SQL, PySpark, Power BI)
+y diseño electrónico. Instructor SENA y fundador de [Quantix Engineering](https://quantix-engineering.web.app).
+
+<!-- PENDIENTE: enlace a LinkedIn y correo de contacto -->
+
+## Proyectos
+
+<!-- proyectos:inicio -->
+| Proyecto | Qué hace | Tecnologías |
+|---|---|---|
+| [Gemelo Digital de Planta con Detección de Fallas](https://github.com/carlosm9602/gemelo-digital-planta) | Una planta industrial simulada que se puede dañar a propósito, y un modelo de ML que detecta la falla antes de que salte la alarma. | Python 3.11, pymodbus, asyncua (OPC UA), FastAPI + WebSocket |
+| [SQL Andino: aprende SQL en el navegador](https://github.com/carlosm9602/sql-andino-interactivo) | Un curso de SQL que corre completo en el navegador, sin instalar nada, que corrige tus consultas al instante con una base de datos de una tienda colombiana. | JavaScript (ES modules), sql.js (SQLite en WebAssembly), CodeMirror, Vite |
+
+_Actualizado: 2026-11-30_
+<!-- proyectos:fin -->
+
+## Herramientas
+
+Python · SQL · PySpark · Power BI · AWS · FastAPI · React · Docker · PLC/SCADA · Modbus · ESP32 · KiCad · SolidWorks
+>>>>>>> 490bb11 (docs: actualiza lista de proyectos)
