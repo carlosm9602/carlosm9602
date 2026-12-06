@@ -58,8 +58,9 @@ y diseño electrónico. Instructor SENA y fundador de [Quantix Engineering](http
 |---|---|---|
 | [Gemelo Digital de Planta con Detección de Fallas](https://github.com/carlosm9602/gemelo-digital-planta) | Una planta industrial simulada que se puede dañar a propósito, y un modelo de ML que detecta la falla antes de que salte la alarma. | Python 3.11, pymodbus, asyncua (OPC UA), FastAPI + WebSocket |
 | [SQL Andino: aprende SQL en el navegador](https://github.com/carlosm9602/sql-andino-interactivo) | Un curso de SQL que corre completo en el navegador, sin instalar nada, que corrige tus consultas al instante con una base de datos de una tienda colombiana. | JavaScript (ES modules), sql.js (SQLite en WebAssembly), CodeMirror, Vite |
+| [Monitor de Vibraciones para Motores (ESP32 + TinyML)](https://github.com/carlosm9602/monitor-vibraciones-esp32) | Un sensor de 15 dólares que se pega a un motor, calcula la FFT en el propio chip y avisa cuando el rodamiento empieza a fallar. | C++ / Arduino framework, PlatformIO, ADXL345 / MPU6050, arduinoFFT |
 
-_Actualizado: 2026-11-30_
+_Actualizado: 2026-12-06_
 <!-- proyectos:fin -->
 
 ## Herramientas
