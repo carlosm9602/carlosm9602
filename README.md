@@ -23,8 +23,9 @@ Aquí publico proyectos completos, documentados y que se pueden ejecutar. Subo u
 | [SQL Andino: aprende SQL en el navegador](https://github.com/carlosm9602/sql-andino-interactivo) | Un curso de SQL que corre completo en el navegador, sin instalar nada, que corrige tus consultas al instante con una base de datos de una tienda colombiana. | JavaScript (ES modules), sql.js (SQLite en WebAssembly), CodeMirror, Vite |
 | [Monitor de Vibraciones para Motores (ESP32 + TinyML)](https://github.com/carlosm9602/monitor-vibraciones-esp32) | Un sensor de 15 dólares que se pega a un motor, calcula la FFT en el propio chip y avisa cuando el rodamiento empieza a fallar. | C++ / Arduino framework, PlatformIO, ADXL345 / MPU6050, arduinoFFT |
 | [Radar de Contratación Pública Colombia](https://github.com/carlosm9602/radar-contratacion-publica) | Un pipeline que lee todos los días los contratos públicos de Colombia y señala los que tienen banderas rojas: contratista único, adiciones excesivas, plazos exprés. | Python 3.11, PySpark, Dagster, dbt-duckdb |
+| [Solar Colombia: cotizador fotovoltaico](https://github.com/carlosm9602/solar-colombia) | Escoge tu municipio, sube tu factura de energía y en dos minutos sabes cuántos paneles necesitas, cuánto cuesta y en cuántos años se paga. | Python 3.11, Streamlit, pandas, Plotly + mapas |
 
-_Actualizado: 2026-12-06_
+_Actualizado: 2026-12-10_
 <!-- proyectos:fin -->
 
 ## Herramientas
